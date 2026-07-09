@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ferment — Slow-Fermented Sourdough Bakery</title>
+  <meta name="description" content="Ferment is a small-batch sourdough bakery. Naturally leavened, slow-fermented, baked daily." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Ferment<span class="logo-dot">.</span></a>
+
+      <nav class="nav" id="primary-nav">
+        <a href="#process">Process</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#order">Order</a>
+      </nav>
+
+      <a href="#order" class="btn btn-small nav-cta">Order ahead</a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Naturally leavened &middot; Lagos, Nigeria</p>
+        <h1>Bread doesn't rush.<br>Neither do we.</h1>
+        <p class="hero-sub">
+          Every loaf at Ferment starts three days before it reaches you —
+          a slow wild-yeast rise, no shortcuts, no commercial yeast.
+          Just flour, water, salt, and time.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">See the menu</a>
+          <a href="#process" class="btn btn-ghost">How we bake</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">72</span>
+            <span class="stat-label">hour ferment</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">5</span>
+            <span class="stat-label">ingredients, max</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">0</span>
+            <span class="stat-label">commercial yeast</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="loaf-card">
+          <svg viewBox="0 0 200 200" class="loaf-svg">
+            <ellipse cx="100" cy="130" rx="85" ry="55" class="loaf-base" />
+            <path d="M 25 120 Q 100 40 175 120 Q 100 150 25 120 Z" class="loaf-top" />
+            <path d="M 60 75 Q 65 95 60 115" class="score-line" />
+            <path d="M 100 65 Q 105 90 100 115" class="score-line" />
+            <path d="M 140 75 Q 135 95 140 115" class="score-line" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS / RISE CURVE (signature element) ============ -->
+  <section class="process" id="process">
+    <div class="container">
+      <p class="eyebrow center">The ferment timeline</p>
+      <h2 class="section-title center">From starter to oven, on dough's schedule</h2>
+
+      <div class="rise-curve-wrap">
+        <svg viewBox="0 0 900 260" class="rise-curve" preserveAspectRatio="none">
+          <path id="rise-path" d="M 20 230 C 150 230, 200 210, 280 170 C 360 130, 380 60, 460 40 C 560 15, 650 20, 740 35 C 800 45, 850 55, 880 60" />
+        </svg>
+
+        <div class="rise-points">
+          <div class="rise-point">
+            <span class="rise-time">Day 1, morning</span>
+            <h3>Feed the starter</h3>
+            <p>Wild yeast and flour, fed and rested until active.</p>
+          </div>
+          <div class="rise-point">
+            <span class="rise-time">Day 1, night</span>
+            <h3>Mix &amp; autolyse</h3>
+            <p>Flour and water rest before salt and starter join in.</p>
+          </div>
+          <div class="rise-point">
+            <span class="rise-time">Day 2</span>
+            <h3>Bulk ferment</h3>
+            <p>A slow 12-hour rise at cool room temperature.</p>
+          </div>
+          <div class="rise-point">
+            <span class="rise-time">Day 3, dawn</span>
+            <h3>Score &amp; bake</h3>
+            <p>Scored by hand, baked in steam, cooled before selling.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <p class="eyebrow center">Today's bake</p>
+      <h2 class="section-title center">A short menu, baked properly</h2>
+
+      <div class="menu-grid">
+
+        <article class="menu-item">
+          <div class="menu-item-visual">
+            <svg viewBox="0 0 100 100"><ellipse cx="50" cy="60" rx="38" ry="26" class="m-shape"/><path d="M20 55 Q50 30 80 55" class="m-line"/></svg>
+          </div>
+          <div class="menu-item-info">
+            <h3>Country Sourdough</h3>
+            <p>Our daily loaf. 72-hour ferment, crisp crust, open crumb.</p>
+            <span class="price">₦4,500</span>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <div class="menu-item-visual">
+            <svg viewBox="0 0 100 100"><rect x="18" y="40" width="64" height="32" rx="10" class="m-shape"/><path d="M25 40 L75 40" class="m-line"/></svg>
+          </div>
+          <div class="menu-item-info">
+            <h3>Rye &amp; Seed Loaf</h3>
+            <p>Dense, malty, packed with toasted sunflower and flax.</p>
+            <span class="price">₦5,000</span>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <div class="menu-item-visual">
+            <svg viewBox="0 0 100 100"><path d="M30 65 Q35 35 50 35 Q65 35 70 65 Z" class="m-shape"/><path d="M50 35 L50 65" class="m-line"/></svg>
+          </div>
+          <div class="menu-item-info">
+            <h3>Plain Croissant</h3>
+            <p>72 layers, hand-laminated, baked fresh every morning.</p>
+            <span class="price">₦1,800</span>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <div class="menu-item-visual">
+            <svg viewBox="0 0 100 100"><circle cx="50" cy="52" r="30" class="m-shape"/><circle cx="50" cy="52" r="10" class="m-hole"/></svg>
+          </div>
+          <div class="menu-item-info">
+            <h3>Cinnamon Sourdough Roll</h3>
+            <p>Slow-fermented dough, brown butter, cinnamon swirl.</p>
+            <span class="price">₦2,200</span>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <div class="menu-item-visual">
+            <svg viewBox="0 0 100 100"><rect x="22" y="38" width="56" height="36" rx="4" class="m-shape"/><path d="M22 50 L78 50 M22 62 L78 62" class="m-line"/></svg>
+          </div>
+          <div class="menu-item-info">
+            <h3>Focaccia, by the slice</h3>
+            <p>Olive oil, rosemary, flaky sea salt. Baked in sheet pans.</p>
+            <span class="price">₦1,500</span>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <div class="menu-item-visual">
+            <svg viewBox="0 0 100 100"><ellipse cx="50" cy="55" rx="32" ry="20" class="m-shape"/><path d="M30 55 L70 55" class="m-line" stroke-dasharray="4 4"/></svg>
+          </div>
+          <div class="menu-item-info">
+            <h3>Sourdough Discard Crackers</h3>
+            <p>Nothing wasted. Thin, crisp, seeded crackers.</p>
+            <span class="price">₦1,200</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <p class="eyebrow center">From regulars</p>
+      <h2 class="section-title center">What keeps people coming back at 7am</h2>
+
+      <div class="reviews-grid">
+        <figure class="review-card">
+          <blockquote>"I've stopped buying bread anywhere else. The crust on the country loaf is unmatched."</blockquote>
+          <figcaption>— Adaeze O., weekly subscriber</figcaption>
+        </figure>
+        <figure class="review-card">
+          <blockquote>"You can taste the difference a real ferment makes. Nothing else feels this textured."</blockquote>
+          <figcaption>— Tunde F., regular</figcaption>
+        </figure>
+        <figure class="review-card">
+          <blockquote>"The cinnamon rolls disappear in my house within an hour of getting home. Every time."</blockquote>
+          <figcaption>— Blessing A., regular</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ORDER FORM ============ -->
+  <section class="order" id="order">
+    <div class="container order-inner">
+      <div class="order-copy">
+        <p class="eyebrow">Order ahead</p>
+        <h2 class="section-title">Reserve your loaf before it's gone</h2>
+        <p>We bake limited quantities daily. Tell us what you'd like and when you're stopping by — we'll have it ready, still warm if you time it right.</p>
+      </div>
+
+      <form id="order-form" class="order-form" novalidate>
+
+        <div class="form-row">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Dominion Adewale" required minlength="2" />
+          <span class="error-msg" data-for="name"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 0803 123 4567" required />
+          <span class="error-msg" data-for="phone"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="item">What would you like?</label>
+          <select id="item" name="item" required>
+            <option value="">Choose an item</option>
+            <option value="Country Sourdough">Country Sourdough — ₦4,500</option>
+            <option value="Rye & Seed Loaf">Rye &amp; Seed Loaf — ₦5,000</option>
+            <option value="Plain Croissant">Plain Croissant — ₦1,800</option>
+            <option value="Cinnamon Sourdough Roll">Cinnamon Sourdough Roll — ₦2,200</option>
+            <option value="Focaccia">Focaccia, by the slice — ₦1,500</option>
+            <option value="Crackers">Sourdough Discard Crackers — ₦1,200</option>
+          </select>
+          <span class="error-msg" data-for="item"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="pickup">Pickup time</label>
+          <input type="time" id="pickup" name="pickup" required />
+          <span class="error-msg" data-for="pickup"></span>
+        </div>
+
+        <div class="form-row form-row-full">
+          <label for="notes">Notes <span class="optional">(optional)</span></label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Any allergies or special requests?"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary form-submit">Reserve my order</button>
+
+        <p class="form-success" id="form-success" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo">Ferment<span class="logo-dot">.</span></span>
+        <p>Slow-fermented sourdough, baked fresh daily in Lagos.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <p>12 Admiralty Way<br>Lekki Phase 1, Lagos</p>
+        <p>Tue–Sun, 7am – 4pm</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p><a href="tel:+2348031234567">+234 803 123 4567</a></p>
+        <p><a href="mailto:hello@ferment.bakery">hello@ferment.bakery</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Ferment Bakery. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
